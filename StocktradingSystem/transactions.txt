@@ -1,0 +1,2 @@
+BUY | AAPL | 5Shares
+SELL | AAPL | 5Shares
